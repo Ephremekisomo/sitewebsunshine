@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - École Primaire Sunshine</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">📚 École Primaire Sunshine</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="a-propos.html">À Propos</a></li>
+                <li><a href="classes.html">Classes</a></li>
+                <li><a href="activites.html">Activités</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Nous Contacter</h1>
+                <p>Vous avez une question ? Nous sommes là pour vous aider !</p>
+            </div>
+        </section>
+
+        <section style="padding: 4rem 2rem; max-width: 1200px; margin: 0 auto;">
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; margin-bottom: 4rem;">
+                <!-- Contact Info -->
+                <div>
+                    <h2 style="color: #FF6B6B; margin-bottom: 2rem;">Nos Coordonnées</h2>
+                    
+                    <div style="background: #F7F7F7; padding: 1.5rem; border-radius: 10px; margin-bottom: 1.5rem;">
+                        <h3 style="color: #4ECDC4; margin-bottom: 0.5rem;">📍 Adresse</h3>
+                        <p>av de la paix<br/>himbi <br/>France</p>
+                    </div>
+
+                    <div style="background: #F7F7F7; padding: 1.5rem; border-radius: 10px; margin-bottom: 1.5rem;">
+                        <h3 style="color: #4ECDC4; margin-bottom: 0.5rem;">📞 Téléphone</h3>
+                        <p><strong>Secrétariat:</strong> 0977742669<br/>
+                        <strong>Fax:</strong>0977742669 <br/>
+                        <strong>Urgence:</strong> 0977742669</p>
+                    </div>
+
+                    <div style="background: #F7F7F7; padding: 1.5rem; border-radius: 10px; margin-bottom: 1.5rem;">
+                        <h3 style="color: #4ECDC4; margin-bottom: 0.5rem;">✉️ Email</h3>
+                        <p><strong>Général:</strong> sunshuna123@gmail.com<br/>
+                        <strong>Inscription:</strong> inscription@ecole-sunshine.fr<br/>
+                        <strong>Directeur:</strong> directeur@ecole-sunshine.fr</p>
+                    </div>
+
+                    <div style="background: #F7F7F7; padding: 1.5rem; border-radius: 10px;">
+                        <h3 style="color: #4ECDC4; margin-bottom: 0.5rem;">🕐 Horaires</h3>
+                        <p><strong>Lundi - Vendredi:</strong><br/>
+                        8h00 - 16h30<br/>
+                        <strong>Accueil:</strong><br/>
+                        7h30 - 8h00<br/>
+                        <strong>Garderie:</strong><br/>
+                        jusqu'à 18h00</p>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div>
+                    <h2 style="color: #FF6B6B; margin-bottom: 2rem;">Nous Envoyer un Message</h2>
+                    <form style="background: #F7F7F7; padding: 2rem; border-radius: 10px;">
+                        <div style="margin-bottom: 1.5rem;">
+                            <label for="nom" style="display: block; font-weight: bold; margin-bottom: 0.5rem; color: #333;">Nom complet *</label>
+                            <input type="text" id="nom" name="nom" required style="width: 100%; padding: 0.75rem; border: 2px solid #ddd; border-radius: 5px; font-size: 1rem;">
+                        </div>
+
+                        <div style="margin-bottom: 1.5rem;">
+                            <label for="email" style="display: block; font-weight: bold; margin-bottom: 0.5rem; color: #333;">Email *</label>
+                            <input type="email" id="email" name="email" required style="width: 100%; padding: 0.75rem; border: 2px solid #ddd; border-radius: 5px; font-size: 1rem;">
+                        </div>
+
+                        <div style="margin-bottom: 1.5rem;">
+                            <label for="telephone" style="display: block; font-weight: bold; margin-bottom: 0.5rem; color: #333;">Téléphone</label>
+                            <input type="tel" id="telephone" name="telephone" style="width: 100%; padding: 0.75rem; border: 2px solid #ddd; border-radius: 5px; font-size: 1rem;">
+                        </div>
+
+                        <div style="margin-bottom: 1.5rem;">
+                            <label for="sujet" style="display: block; font-weight: bold; margin-bottom: 0.5rem; color: #333;">Sujet *</label>
+                            <select id="sujet" name="sujet" required style="width: 100%; padding: 0.75rem; border: 2px solid #ddd; border-radius: 5px; font-size: 1rem;">
+                                <option value="">Sélectionnez un sujet</option>
+                                <option value="inscription">Inscription</option>
+                                <option value="information">Information générale</option>
+                                <option value="reclamation">Réclamation</option>
+                                <option value="suggestion">Suggestion</option>
+                                <option value="autre">Autre</option>
+                            </select>
+                        </div>
+
+                        <div style="margin-bottom: 1.5rem;">
+                            <label for="message" style="display: block; font-weight: bold; margin-bottom: 0.5rem; color: #333;">Message *</label>
+                            <textarea id="message" name="message" required rows="5" style="width: 100%; padding: 0.75rem; border: 2px solid #ddd; border-radius: 5px; font-size: 1rem; font-family: Arial, sans-serif;"></textarea>
+                        </div>
+
+                        <button type="submit" style="background: linear-gradient(135deg, #FF6B6B, #4ECDC4); color: white; border: none; padding: 1rem 2rem; font-size: 1rem; border-radius: 5px; cursor: pointer; font-weight: bold; width: 100%; transition: transform 0.3s;">
+                            Envoyer le Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- FAQ Section -->
+            <h2 style="text-align: center; color: #FF6B6B; margin-bottom: 2rem; font-size: 2.5rem;">Questions Fréquentes</h2>
+            
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem;">
+                <details style="background: #F7F7F7; padding: 1.5rem; border-radius: 10px; cursor: pointer;">
+                    <summary style="font-weight: bold; color: #FF6B6B; margin-bottom: 0.5rem;">Comment inscrire mon enfant ?</summary>
+                    <p style="color: #666; margin-top: 1rem;">Pour inscrire votre enfant, veuillez nous contacter par téléphone ou email pour connaître les modalités et les places disponibles. Nous organisons également des journées portes ouvertes.</p>
+                </details>
+
+                <details style="background: #F7F7F7; padding: 1.5rem; border-radius: 10px; cursor: pointer;">
+                    <summary style="font-weight: bold; color: #FF6B6B; margin-bottom: 0.5rem;">Quel est le coût de la scolarité ?</summary>
+                    <p style="color: #666; margin-top: 1rem;">Les frais de scolarité varient selon le niveau. Nous proposons également des bourses et des aide pour les familles. Contactez notre service d'inscription pour plus de détails.</p>
+                </details>
+
+                <details style="background: #F7F7F7; padding: 1.5rem; border-radius: 10px; cursor: pointer;">
+                    <summary style="font-weight: bold; color: #FF6B6B; margin-bottom: 0.5rem;">Y a-t-il une garderie ?</summary>
+                    <p style="color: #666; margin-top: 1rem;">Oui, nous proposons une garderie avant et après les cours. L'accueil commence à 7h30 et la garderie continue jusqu'à 18h00.</p>
+                </details>
+
+                <details style="background: #F7F7F7; padding: 1.5rem; border-radius: 10px; cursor: pointer;">
+                    <summary style="font-weight: bold; color: #FF6B6B; margin-bottom: 0.5rem;">Comment contacter l'école en cas d'urgence ?</summary>
+                    <p style="color: #666; margin-top: 1rem;">Appelez notre ligne d'urgence au 01 23 45 67 89 poste 1. Un membre du personnel sera toujours disponible.</p>
+                </details>
+
+                <details style="background: #F7F7F7; padding: 1.5rem; border-radius: 10px; cursor: pointer;">
+                    <summary style="font-weight: bold; color: #FF6B6B; margin-bottom: 0.5rem;">Les enfants ayant des besoins spéciaux sont-ils acceptés ?</summary>
+                    <p style="color: #666; margin-top: 1rem;">Oui, nous accueillons tous les enfants. Nous avons une équipe spécialisée pour soutenir les élèves ayant des besoins particuliers.</p>
+                </details>
+
+                <details style="background: #F7F7F7; padding: 1.5rem; border-radius: 10px; cursor: pointer;">
+                    <summary style="font-weight: bold; color: #FF6B6B; margin-bottom: 0.5rem;">Y a-t-il une restauration scolaire ?</summary>
+                    <p style="color: #666; margin-top: 1rem;">Oui, nos menus sont préparés par nos cuisiniers avec des aliments frais et équilibrés. Nous prenons en compte les régimes alimentaires spéciaux et les allergies.</p>
+                </details>
+            </div>
+        </section>
+
+        <!-- Map Section -->
+        <section style="padding: 4rem 2rem; background: #F7F7F7; margin-top: 4rem;">
+            <h2 style="text-align: center; color: #FF6B6B; margin-bottom: 2rem; font-size: 2.5rem;">Nous Trouver</h2>
+                <div style="max-width: 1200px; margin: 0 auto;">
+                <!-- Ancien embed Google Maps (conservé commenté) -->
+                <!-- <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2624.8218509938206!2d2.3522!3d48.8566!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47e66e1f06e2b70f%3A0x40b82c3688c9460!2s123%20Rue%20de%20l'%C3%89ducation%2C%2075000%20Paris!5e0!3m2!1sfr!2sfr!4v1234567890" width="100%" height="400" style="border: none; border-radius: 10px;" allowfullscreen="" loading="lazy"></iframe> -->
+                <!-- Carte active : centrée sur Goma -->
+                <iframe src="https://www.google.com/maps?q=-1.6797,29.2317&z=14&output=embed" width="100%" height="400" style="border: none; border-radius: 10px;" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+            
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>École Primaire Sunshine</h4>
+                <p>Adresse: Himbi,av de la paix,45 </p>
+                <p>Téléphone: 0977742669</p>
+                <p>Email: sunshuna123@gmail.com</p>
+            </div>
+            <div class="footer-section">
+                <h4>Horaires</h4>
+                <p>Lundi - Vendredi: 8h00 - 16h30</p>
+                <p>Accueil: 7h30 - 8h00</p>
+                <p>Garderie: jusqu'à 18h00</p>
+            </div>
+            <div class="footer-section">
+                <h4>Suivez-nous</h4>
+                <p>
+                    <a href="#">Facebook</a> | 
+                    <a href="#">Instagram</a> | 
+                    <a href="#">Twitter</a>
+                </p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 École Primaire Sunshine. Tous droits réservés.</p>
+        </div>
+    </footer>
+</body>
+</html>
